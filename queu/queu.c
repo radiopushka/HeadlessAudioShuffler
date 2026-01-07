@@ -24,7 +24,7 @@ char* get_file_line(char* file){
 
   char* first_line=NULL;
   
-  char c;
+  int c;
   int hit=0;
   while((c=fgetc(f))!=EOF){
    if(c=='\n'){
